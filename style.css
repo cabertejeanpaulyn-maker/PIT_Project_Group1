@@ -1,0 +1,36 @@
+body {
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg4F-av_akqB5Qf8Cfp9WKwh-zB2gKHT8qUTHacd5hxHSHIP6OwC-h3aQ&s=10');
+    background-size: cover;
+}
+p{
+    font-family: sans-serif;
+}
+h1{
+    font-family: sans-serif;
+}
+.landing {
+    h1 {
+        background-color: aqua;
+        border-radius: 20px;
+        text-align: center;
+        width: 300px;
+        height: 100px;
+    }
+    .button {
+        background-color: aqua;
+    }
+    p{
+        background-color: aqua;
+        border-radius: 20px;
+        text-align: center;
+    }
+}
+nav {
+    div {
+        p{
+            background-color: aqua;
+            border-radius: 20px;
+            text-align: center;
+        }
+    }
+}
