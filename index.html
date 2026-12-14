@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Information Technology</title>
     <link rel="stylesheet" href="style.css">
-  
 </head>
 
 <body>
@@ -15,7 +13,7 @@
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
-            <li><a href="#About Us">About Us</a></li>
+            <li><a href="about.html">About Us</a></li>
         </ul>
     </nav>
 
@@ -34,22 +32,19 @@
                 through our learning experience as a student.
             </p>
 
-            <button class="explore-btn" onclick="showCourses()">
-                Want to Explore More?
-            </button>
+            <!-- Clicking this link shows the courses -->
+            <a href="#courses" class="explore-btn">Want to Explore More?</a>
 
             <!-- COURSE OPTIONS -->
             <div class="courses" id="courses">
 
-                <div class="course-box"
-                     onclick="openCourse('IT111')">
+                <a href="andam.html" class="course-box">
                     <h2>IT111</h2>
-                </div>
+                </a>
 
-                <div class="course-box"
-                     onclick="openCourse('IT112')">
+                <a href="it112.html" class="course-box">
                     <h2>IT112</h2>
-                </div>
+                </a>
 
             </div>
 
